@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "watch:sass": "sass sass/style.scss css/style.css --watch",
+    "build": "sass sass/style.scss css/style.css --style=compressed",
     "server": "live-server --port=3000",
     "dev": "npm-run-all --parallel server watch:sass"
   },
