@@ -1,24 +1,22 @@
-@import "abstracts/mixins";
-@import "abstracts/variables";
-@import "abstracts/functions";
+@use "abstracts" as *;
 
-@import "base/base";
-@import "base/typography";
-@import "base/utilities";
-@import "base/animations";
+@use "base/base";
+@use "base/typography";
+@use "base/utilities";
+@use "base/animations";
 
-@import "components/buttons";
-@import "components/composition";
-@import "components/feature-box";
-@import "components/card";
-@import "components/stories";
-@import "components/bg-video";
-@import "components/form";
-@import "components/popup";
+@use "components/buttons";
+@use "components/composition";
+@use "components/feature-box";
+@use "components/card";
+@use "components/stories";
+@use "components/bg-video";
+@use "components/form";
+@use "components/popup";
 
-@import "layout/grid";
-@import "layout/header";
-@import "layout/footer";
-@import "layout/navigation";
+@use "layout/grid";
+@use "layout/header";
+@use "layout/footer";
+@use "layout/navigation";
 
-@import "pages/home";
+@use "pages/home";
