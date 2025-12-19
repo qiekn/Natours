@@ -1,8 +1,8 @@
 .story {
   width: 75%;
   margin: 0 auto;
-  box-shadow: 0 3rem 6rem rgba($color-black, .1);
-  background-color: rgba($color-white, .6);
+  box-shadow: 0 3rem 6rem rgba($color-black, 0.1);
+  background-color: rgba($color-white, 0.6);
   border-radius: 3px;
   padding: 6rem;
   font-size: $default-font-size;
@@ -24,7 +24,7 @@
   &__img {
     height: 100%;
     transform: translateX(-3rem) scale(1.4);
-    transition: all .5s;
+    transition: all 0.5s;
   }
 
   &__text {
