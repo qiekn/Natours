@@ -4,11 +4,13 @@
   "description": "Landing page for natours",
   "main": "index.js",
   "scripts": {
-    "compile:sass": "node-sass sass/main.scss css/style.css -w"
+    "watch:sass": "sass sass/style.scss css/style.css --watch",
+    "server": "live-server --port=3000",
+    "dev": "npm-run-all --parallel server watch:sass"
   },
-  "author": "leoua7",
-  "license": "ISC",
   "devDependencies": {
-    "node-sass": "^9.0.0"
+    "live-server": "^1.2.2",
+    "npm-run-all": "^4.1.5",
+    "sass": "^1.81.0"
   }
 }
